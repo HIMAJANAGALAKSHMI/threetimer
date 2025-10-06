@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Countdown Timer</title>
+  <style>
+    body {
+      background-color:aqua;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 80px;
+    }
+
+    h1 {
+      color: #333;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background-color: red;
+      color: white;
+      padding: 12px 20px;
+      margin: 5px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s;
+    }
+
+    button:hover {
+      background-color: green;
+      transform: scale(1.05);
+    }
+
+    button:active {
+      background-color: blue;
+      transform: scale(0.95);
+    }
+
+    #timer {
+      font-size: 28px;
+      margin-top: 20px;
+      font-weight: bold;
+      color: black;
+    }
+
+    .red {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <center>
+    <h1>Click a Button</h1>
+    <button onclick="startTimer(10)">10 Sec</button>
+    <button onclick="startTimer(20)">20 Sec</button>
+    <button onclick="startTimer(30)">30 Sec</button>
+    <p id="timer">Timer: 0</p>
+  </center>
+  <script src="threetimer.js"></script>
+</body>
+</html>
